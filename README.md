@@ -1,3 +1,6 @@
+<img width="975" height="548" alt="Screenshot 2026-12-24 012922" src="https://github.com/user-attachments/assets/38614bf8-1eba-4812-be75-1449211c5b57" />
+<img width="974" height="548" alt="Screenshot 2026-12-24 012851" src="https://github.com/user-attachments/assets/ed949506-e205-4f80-862c-2e9476c0ba89" />
+<img width="975" height="547" alt="dashboard-overview png" src="https://github.com/user-attachments/assets/19179a46-f5ec-4033-9f41-75afd5e8a23e" />
 # Bupa Healthcare — Patient Satisfaction & Service Quality Analysis
 
 > **A Power BI project that measures what drives patient dissatisfaction at a large private-healthcare provider — and pinpoints where management should act first.**
