@@ -40,4 +40,4 @@ Microsoft Power BI (Power Query for cleaning, relational model, DAX for KPIs, in
 * **Over-interpreting associations:** use cautious wording ("associated with") and list limitations.
 
 ## 8. Team Setup
-Working individually across data cleaning, modelling, dashboard design, and reporting.
+Working as a group across data cleaning, modelling, dashboard design, and reporting.
