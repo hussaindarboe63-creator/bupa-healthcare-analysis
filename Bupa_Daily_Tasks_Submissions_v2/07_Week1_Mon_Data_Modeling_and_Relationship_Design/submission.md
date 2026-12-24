@@ -2,6 +2,8 @@
 
 **Expected Deliverable:** Star-Schema Model Specification
 
+<img width="1126" height="456" alt="Screenshot 2026-12-24 181700" src="https://github.com/user-attachments/assets/55e72f38-493a-42f4-82eb-a6ed18c2d726" />
+
 ## 1. Hub Architecture
 `ServiceInteractions` serves as the central hub connecting `Patients`, `SurveyResponses`, `Complaints`, and the `Date` table.
 
