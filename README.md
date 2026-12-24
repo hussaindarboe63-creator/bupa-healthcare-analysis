@@ -29,9 +29,9 @@ A three-page interactive Power BI dashboard (cross-filtering slicers, KPI cards,
 
 | Page | Shows | Screenshot |
 | --- | --- | --- |
-| **Overview** | KPI cards, monthly satisfaction trend, department scores, satisfaction by service category and age group | <img width="975" height="548" alt="Screenshot 2026-12-24 012922" src="https://github.com/user-attachments/assets/38614bf8-1eba-4812-be75-1449211c5b57" /> |
+| **Overview** | KPI cards, monthly satisfaction trend, department scores, satisfaction by service category and age group | <img width="975" height="547" alt="dashboard-overview png" src="https://github.com/user-attachments/assets/19179a46-f5ec-4033-9f41-75afd5e8a23e" /> |
 | **Service Diagnostics** | Wait-time vs satisfaction/complaints, department operational quadrants, full driver matrix | <img width="974" height="548" alt="Screenshot 2026-12-24 012851" src="https://github.com/user-attachments/assets/ed949506-e205-4f80-862c-2e9476c0ba89" /> |
-| **Complaints & Action Tracker** | Complaint totals & status, complaints by category × resolution, unresolved action log | <img width="975" height="547" alt="dashboard-overview png" src="https://github.com/user-attachments/assets/19179a46-f5ec-4033-9f41-75afd5e8a23e" /> |
+| **Complaints & Action Tracker** | Complaint totals & status, complaints by category × resolution, unresolved action log | <img width="975" height="548" alt="Screenshot 2026-12-24 012922" src="https://github.com/user-attachments/assets/38614bf8-1eba-4812-be75-1449211c5b57" /> |
 
 
 
