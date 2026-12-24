@@ -9,9 +9,9 @@
 ## 2. Top Complaint Categories & Backlog
 * **Billing or Claims:** 20 complaints (**5** unresolved)
 * **Care Coordination:** 15 complaints (**6** unresolved — weakest resolution rate)
-* **Waiting Time:** 13 complaints
-* **Appointment Access:** 12 complaints
-* **Discharge or Follow-up:** 10 complaints
+* **Waiting Time:** 13 complaints (**1** in Progress)
+* **Appointment Access:** 12 complaints (**1** in Progress)
+* **Discharge or Follow-up:** 10 complaints (**3** unresolved)
 
 ## 3. Department Complaint Rates
 * **Primary Care:** 7.5%
