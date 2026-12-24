@@ -33,7 +33,7 @@ A three-page interactive Power BI dashboard (cross-filtering slicers, KPI cards,
 | **Service Diagnostics** | Wait-time vs satisfaction/complaints, department operational quadrants, full driver matrix | <img width="974" height="548" alt="Screenshot 2026-12-24 012851" src="https://github.com/user-attachments/assets/ed949506-e205-4f80-862c-2e9476c0ba89" /> |
 | **Complaints & Action Tracker** | Complaint totals & status, complaints by category × resolution, unresolved action log | <img width="975" height="547" alt="dashboard-overview png" src="https://github.com/user-attachments/assets/19179a46-f5ec-4033-9f41-75afd5e8a23e" /> |
 
-> 📌 Rename your three screenshots to `dashboard-overview.png`, `dashboard-service.png` and `dashboard-complaints.png`, drop them in an `assets/` folder, and the images above will render automatically.
+
 
 ---
 
